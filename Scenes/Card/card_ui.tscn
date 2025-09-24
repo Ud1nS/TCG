@@ -1,0 +1,105 @@
+[gd_scene load_steps=13 format=3 uid="uid://blph5jdx2j72c"]
+
+[ext_resource type="Theme" uid="uid://b1njbo8bx2tgm" path="res://main_theme.tres" id="1_qkrl2"]
+[ext_resource type="Script" path="res://Scenes/Card/card_ui.gd" id="2_aprqy"]
+[ext_resource type="Script" path="res://Scenes/Card/Card_State_Machine.gd" id="3_e83vv"]
+[ext_resource type="StyleBox" uid="uid://teohvhssanr5" path="res://Scenes/Card/style/card_draggin_style.tres" id="3_ovyfa"]
+[ext_resource type="Texture2D" uid="uid://dy125u24od6dc" path="res://assets/knight.jpg" id="3_sxka3"]
+[ext_resource type="Script" path="res://Scenes/Card/card_state/card_base_state.gd" id="4_gx80l"]
+[ext_resource type="Script" path="res://Scenes/Card/card_state/card_clicked_state.gd" id="5_bpyuc"]
+[ext_resource type="Script" path="res://Scenes/Card/card_state/card_dragging_state.gd" id="6_e40dv"]
+[ext_resource type="Script" path="res://Scenes/Card/card_state/card_releasing_state.gd" id="7_xo4i3"]
+[ext_resource type="Script" path="res://Scenes/Card/card_state/card_aiming_state.gd" id="8_104wi"]
+[ext_resource type="AudioStream" uid="uid://ctu7epdcu2p6e" path="res://assets/click-3.ogg" id="11_uosfq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1up4b"]
+size = Vector2(120, 150)
+
+[node name="Card UI" type="Control"]
+custom_minimum_size = Vector2(120, 150)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 120.0
+offset_bottom = 150.0
+theme = ExtResource("1_qkrl2")
+script = ExtResource("2_aprqy")
+metadata/_edit_use_anchors_ = true
+
+[node name="Border" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+theme_override_styles/panel = ExtResource("3_ovyfa")
+metadata/_edit_use_anchors_ = true
+
+[node name="Image" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_sxka3")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Cost" type="Label" parent="."]
+layout_mode = 1
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 45.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 30
+text = "2"
+metadata/_edit_use_anchors_ = true
+
+[node name="DropPointDetector" type="Area2D" parent="."]
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DropPointDetector"]
+position = Vector2(60, 75)
+shape = SubResource("RectangleShape2D_1up4b")
+
+[node name="CardStateMachine" type="Node" parent="." node_paths=PackedStringArray("initial_state")]
+script = ExtResource("3_e83vv")
+initial_state = NodePath("CardBaseState")
+
+[node name="CardBaseState" type="Node" parent="CardStateMachine"]
+script = ExtResource("4_gx80l")
+
+[node name="CardClickedState" type="Node" parent="CardStateMachine"]
+script = ExtResource("5_bpyuc")
+state = 1
+
+[node name="CardDraggingState" type="Node" parent="CardStateMachine"]
+script = ExtResource("6_e40dv")
+state = 2
+
+[node name="CardReleasingState" type="Node" parent="CardStateMachine"]
+script = ExtResource("7_xo4i3")
+state = 4
+
+[node name="CardAimingState" type="Node" parent="CardStateMachine"]
+script = ExtResource("8_104wi")
+state = 3
+
+[node name="release_cards" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("11_uosfq")
+volume_db = 24.0
+pitch_scale = 3.56
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="area_entered" from="DropPointDetector" to="." method="_on_drop_point_detector_area_entered"]
+[connection signal="area_exited" from="DropPointDetector" to="." method="_on_drop_point_detector_area_exited"]

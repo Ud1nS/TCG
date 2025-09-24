@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://c7vyvntljxkrw"]
+
+[ext_resource type="Texture2D" uid="uid://b3yehfaf5abd3" path="res://assets/Spell Card/russian_roulette.png" id="1_d2r2m"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/russian_roullete.gd" id="1_rqfrq"]
+
+[resource]
+script = ExtResource("1_rqfrq")
+id = "Russian Roulette"
+type = 2
+target = 2
+cost = 1
+image = ExtResource("1_d2r2m")
+tooltip_text = "[center][color=purple]Kill random player unit[/color]. This can missed[/center]"

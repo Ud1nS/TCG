@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PlayerPoints" load_steps=3 format=3 uid="uid://bhoi3dag5ju52"]
+
+[ext_resource type="Script" path="res://custom_resources/player_points.gd" id="1_dq70l"]
+[ext_resource type="Resource" uid="uid://mva1hxlnh8iv" path="res://Scenes/Player/Startup Resource/card_deck_start.tres" id="2_uo363"]
+
+[resource]
+script = ExtResource("1_dq70l")
+starting_deck = ExtResource("2_uo363")
+cards_per_turn = 3
+max_mana = 4
+username = "YOU"
+point_per_turn = 1
+starting_point = 0

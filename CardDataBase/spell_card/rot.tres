@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://cyrq6jru0ti8g"]
+
+[ext_resource type="Texture2D" uid="uid://dhbx1gbapvcmo" path="res://assets/Spell Card/rot.png" id="1_8d7nc"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/rot.gd" id="2_o2rsq"]
+
+[resource]
+script = ExtResource("2_o2rsq")
+id = "rot"
+type = 2
+target = 0
+cost = 1
+image = ExtResource("1_8d7nc")
+tooltip_text = "[center]Deal [color=red]2[/color] damage to all enemy Point.[/center]"

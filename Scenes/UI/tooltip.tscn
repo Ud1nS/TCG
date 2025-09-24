@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://c7m0ddqad18ee"]
+
+[ext_resource type="Theme" uid="uid://b1njbo8bx2tgm" path="res://main_theme.tres" id="1_u2q1y"]
+[ext_resource type="Script" path="res://Scenes/UI/tooltip.gd" id="2_q6ud1"]
+
+[node name="Tooltip" type="PanelContainer"]
+offset_right = 400.0
+offset_bottom = 100.0
+theme = ExtResource("1_u2q1y")
+script = ExtResource("2_q6ud1")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="TooltipText" type="RichTextLabel" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 30
+theme_override_font_sizes/bold_font_size = 30
+theme_override_font_sizes/italics_font_size = 30
+theme_override_font_sizes/bold_italics_font_size = 30
+theme_override_font_sizes/mono_font_size = 30
+bbcode_enabled = true
+text = "ToolTip Description
+"
+shortcut_keys_enabled = false

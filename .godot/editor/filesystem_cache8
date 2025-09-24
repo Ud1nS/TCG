@@ -1,0 +1,186 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1751172288
+export_presets.cfg::TextFile::-1::1723297722::0::1::::<><>::
+fantasy_icon.png::CompressedTexture2D::8831249031411585621::1723284936::1751172300::1::::<><>::
+main_theme.tres::Theme::4238716554196225484::1723280384::0::1::::<><>::uid://bmb84j4ily7lp::::res://Scenes/Card/style/card_base_style.tres<>uid://vjkfsfkchhdo::::res://assets/MorrisRoman-Black.ttf<>uid://dc0wj5xj60hbd::::res://Scenes/Card/style/card_hover_style.tres
+::res://assets/::1723257010
+aurora.png::CompressedTexture2D::1523611759211225633::1723256964::1751172295::1::::<><>::
+Cards Paper Hit Wood Hard 3 Sound Effect (mp3cut.net).mp3::AudioStreamMP3::8059101199618799303::1723230014::1751172295::1::::<><>::
+click-3.ogg::AudioStreamOggVorbis::6149667831137501942::1723227574::1751172295::1::::<><>::
+Enemy Turn.mp3::AudioStreamMP3::5450495920345881547::1723229312::1751172295::1::::<><>::
+enemy_example.png::CompressedTexture2D::3976828052528024185::1721566518::1751172295::1::::<><>::
+fireball.jpeg::CompressedTexture2D::991697001468900205::1721766836::1751172295::1::::<><>::
+Game Start (mp3cut.net).mp3::AudioStreamMP3::7728383917524234487::1723229532::1751172295::1::::<><>::
+healer.jpg::CompressedTexture2D::2823365267447678742::1722573956::1751172296::1::::<><>::
+knight.jpg::CompressedTexture2D::8899162146132687932::1721766836::1751172296::1::::<><>::
+main_menu_audio.ogg::AudioStreamOggVorbis::9022959731799174282::1723227498::1751172295::1::::<><>::
+MorrisRoman-Black.ttf::FontFile::1493162168684042088::1721526870::1751172295::1::::<><>::
+point ball.png::CompressedTexture2D::8796455735950569137::1721738924::1751172295::1::::<><>::
+tavern_background.jpg::CompressedTexture2D::3179817922203886218::1721500804::1751172296::1::::<><>::
+Wooden ButtonPlate Click (Minecraft Sound) - Sound Effect for editing.mp3::AudioStreamMP3::5275403354400565316::1723230090::1751172295::1::::<><>::
+woodtexture.jpg::CompressedTexture2D::231078757070736459::1721746276::1751172296::1::::<><>::
+::res://assets/Attack Card/::1723208914
+Acedia.png::CompressedTexture2D::2826476728229509054::1723007044::1751172296::1::::<><>::
+Assasin.png::CompressedTexture2D::6974304660348461953::1723006998::1751172296::1::::<><>::
+Astaroth.png::CompressedTexture2D::3112633841220310017::1723007066::1751172296::1::::<><>::
+Avaritia.png::CompressedTexture2D::552820884709045515::1723007084::1751172296::1::::<><>::
+Gula.png::CompressedTexture2D::7583472280273618171::1723007150::1751172296::1::::<><>::
+healer.png::CompressedTexture2D::5652515156588127958::1723007172::1751172296::1::::<><>::
+Ira.png::CompressedTexture2D::8845298367104398169::1723007200::1751172296::1::::<><>::
+Knight.png::CompressedTexture2D::5649600569155757685::1723007222::1751172296::1::::<><>::
+Lilith.png::CompressedTexture2D::2970067685620272294::1723007246::1751172296::1::::<><>::
+Luxuria.png::CompressedTexture2D::4935885749705049622::1723007298::1751172296::1::::<><>::
+Pietas.png::CompressedTexture2D::7538398820884702829::1723007328::1751172296::1::::<><>::
+Sorcerer.png::CompressedTexture2D::9154083540731031608::1723007020::1751172297::1::::<><>::
+Superbia.png::CompressedTexture2D::7690596776211108344::1723007354::1751172297::1::::<><>::
+Vaingloria.png::CompressedTexture2D::743378632814001032::1723007378::1751172297::1::::<><>::
+::res://assets/Spell Card/::1723295638
+campfire.png::CompressedTexture2D::1292609741383685357::1723196834::1751172297::1::::<><>::
+coin.png::CompressedTexture2D::4921034897350278496::1723256964::1751172297::1::::<><>::
+Curse.png::CompressedTexture2D::8267495156526125285::1723007102::1751172297::1::::<><>::
+demonic_ritual.png::CompressedTexture2D::867244611872777975::1723288266::1751172297::1::::<><>::
+energy_drink.png::CompressedTexture2D::3448691853323631740::1723288266::1751172297::1::::<><>::
+Fireball.png::CompressedTexture2D::9147153279483145649::1723007426::1751172297::1::::<><>::
+heaven_bless.png::CompressedTexture2D::6021759916584988223::1723295638::1751172297::1::::<><>::
+holy_water.png::CompressedTexture2D::5923703918478752817::1723288694::1751172295::1::::<><>::
+nuke.png::CompressedTexture2D::259232063681502102::1723256964::1751172295::1::::<><>::
+rot.png::CompressedTexture2D::7654091572480524038::1723007124::1751172295::1::::<><>::
+russian_roulette.png::CompressedTexture2D::4401509003067861766::1723283062::1751172295::1::::<><>::
+skull.png::CompressedTexture2D::7399148197124378864::1723289210::1751172295::1::::<><>::
+::res://CardDataBase/::1723243280
+::res://CardDataBase/attack_card/::1723208914
+::res://CardDataBase/attack_card/Demon/::1723295644
+Acedia.gd::GDScript::-1::1723205510::0::1::::<>Card<>::
+Acedia.tres::Resource::4101602331187818072::1723198928::0::1::::<><>::uid://bgjfwnr6nvldu::::res://assets/Attack Card/Acedia.png<>res://CardDataBase/attack_card/Demon/Acedia.gd
+Astaroth.gd::GDScript::-1::1723295644::0::1::::<>Card<>::
+Astaroth.tres::Resource::7289796523042471523::1723293678::0::1::::<><>::uid://bkl1viboape46::::res://assets/Attack Card/Astaroth.png<>res://CardDataBase/attack_card/Demon/Astaroth.gd
+Avaritia.gd::GDScript::-1::1723295324::0::1::::<>Card<>::
+Avaritia.tres::Resource::4224866166959680974::1723287778::0::1::::<><>::uid://h4145mgv2skh::::res://assets/Attack Card/Avaritia.png<>res://CardDataBase/attack_card/Demon/Avaritia.gd
+demon_imp.gd::GDScript::-1::1723287332::0::1::::<>Card<>::
+demon_imp.tres::Resource::765448112349804757::1723287332::0::1::::<><>::uid://dgbqxewitalt0::::res://assets/Attack Card/Gula.png<>res://CardDataBase/attack_card/Demon/demon_imp.gd
+Ira.gd::GDScript::-1::1723295314::0::1::::<>Card<>::
+Ira.tres::Resource::4707993225519118228::1723294656::0::1::::<><>::uid://dyay1igrminaf::::res://assets/Attack Card/Ira.png<>res://CardDataBase/attack_card/Demon/Ira.gd
+Lilith.gd::GDScript::-1::1723294658::0::1::::<>Card<>::
+Lilith.tres::Resource::1856359406234966481::1723294656::0::1::::<><>::uid://bikyt0pytbw7w::::res://assets/Attack Card/Lilith.png<>res://CardDataBase/attack_card/Demon/Lilith.gd
+Luxuria.gd::GDScript::-1::1723205510::0::1::::<>Card<>::
+Luxuria.tres::Resource::674727118856381708::1723205384::0::1::::<><>::uid://cck8k1vqud5d7::::res://assets/Attack Card/Luxuria.png<>res://CardDataBase/attack_card/Demon/Luxuria.gd
+Pietas.gd::GDScript::-1::1723205384::0::1::::<>Card<>::
+Pietas.tres::Resource::6048612106987242328::1723205384::0::1::::<><>::uid://dfnwleirk1sl6::::res://assets/Attack Card/Pietas.png<>res://CardDataBase/attack_card/Demon/Pietas.gd
+Superbia.gd::GDScript::-1::1723287778::0::1::::<>Card<>::
+Superbia.tres::Resource::5593462868522802697::1723205426::0::1::::<><>::uid://dhtnagecqxdoy::::res://assets/Attack Card/Superbia.png<>res://CardDataBase/attack_card/Demon/Superbia.gd
+Vaingloria.gd::GDScript::-1::1723205516::0::1::::<>Card<>::
+Vaingloria.tres::Resource::8766244139425905414::1723205474::0::1::::<><>::uid://kudlqeb7fl5y::::res://assets/Attack Card/Vaingloria.png<>res://CardDataBase/attack_card/Demon/Vaingloria.gd
+::res://CardDataBase/attack_card/Human/::1723285842
+Assasin.gd::GDScript::-1::1723203692::0::1::::<>Card<>::
+Assasin.tres::Resource::4883878511072867256::1723280384::0::1::::<><>::res://CardDataBase/attack_card/Human/Assasin.gd<>uid://c6mn1qj33pfsr::::res://assets/Attack Card/Assasin.png
+healer.gd::GDScript::-1::1723246500::0::1::::<>Card<>::
+healer.tres::Resource::5140984837879402750::1723280384::0::1::::<><>::uid://cmsedmgxtgj8q::::res://assets/Attack Card/healer.png<>res://CardDataBase/attack_card/Human/healer.gd
+knight.gd::GDScript::-1::1723246540::0::1::::<>Card<>::
+knight.tres::Resource::6147819164221534998::1723280384::0::1::::<><>::uid://cmqydi6q28pnh::::res://assets/Attack Card/Knight.png<>res://CardDataBase/attack_card/Human/knight.gd
+Sorcerer.gd::GDScript::-1::1723246654::0::1::::<>Card<>::
+Sorcerer.tres::Resource::7810858867149582091::1723285842::0::1::::<><>::uid://d3okoh1h54g45::::res://assets/Attack Card/Sorcerer.png<>res://CardDataBase/attack_card/Human/Sorcerer.gd
+::res://CardDataBase/spell_card/::1723297620
+aurora.gd::GDScript::-1::1723256180::0::1::::<>Card<>::
+aurora.tres::Resource::8585705317902604948::1723280384::0::1::::<><>::res://CardDataBase/spell_card/aurora.gd<>uid://vybwsrmv417b::::res://assets/aurora.png
+camp_fire.gd::GDScript::-1::1723288706::0::1::::<>Card<>::
+camp_fire.tres::Resource::4129235062915898103::1723288706::0::1::::<><>::uid://sofdggm63854::::res://assets/Spell Card/campfire.png<>res://CardDataBase/spell_card/camp_fire.gd
+coin.gd::GDScript::-1::1723280384::0::1::::<>Card<>::
+coin.tres::Resource::4285320122845584365::1723280384::0::1::::<><>::uid://ccd1yxalrp6sy::::res://assets/Spell Card/coin.png<>res://CardDataBase/spell_card/coin.gd
+curse.gd::GDScript::-1::1723294504::0::1::::<>Card<>::
+curse.tres::Resource::7544496865350255932::1723294504::0::1::::<><>::uid://dp13o4s5i7g10::::res://assets/Spell Card/Curse.png<>res://CardDataBase/spell_card/curse.gd
+death.gd::GDScript::-1::1723289230::0::1::::<>Card<>::
+death.tres::Resource::9220058339066153307::1723289214::0::1::::<><>::uid://ddog5it21uuq7::::res://assets/Spell Card/skull.png<>res://CardDataBase/spell_card/death.gd
+demonic_ritual.gd::GDScript::-1::1723294504::0::1::::<>Card<>::
+demonic_ritual.tres::Resource::6159703993618630660::1723294504::0::1::::<><>::uid://mmdnlhgtde6b::::res://assets/Spell Card/demonic_ritual.png<>res://CardDataBase/spell_card/demonic_ritual.gd
+energy_drink.gd::GDScript::-1::1723288706::0::1::::<>Card<>::
+energy_drink.tres::Resource::7916361432492525926::1723288706::0::1::::<><>::uid://bpetplkxrbb1m::::res://assets/Spell Card/energy_drink.png<>res://CardDataBase/spell_card/energy_drink.gd
+fireball.gd::GDScript::-1::1723288792::0::1::::<>Card<>::
+fireball.tres::Resource::6677674879636134061::1723282518::0::1::::<><>::uid://d3k7jpqlnjyvp::::res://assets/Spell Card/Fireball.png<>res://CardDataBase/spell_card/fireball.gd
+heaven_bless.gd::GDScript::-1::1723295644::0::1::::<>Card<>::
+heaven_bless.tres::Resource::4144522151973514581::1723295644::0::1::::<><>::uid://cr18rg8ife6el::::res://assets/Spell Card/heaven_bless.png<>res://CardDataBase/spell_card/heaven_bless.gd
+holy_water.gd::GDScript::-1::1723288706::0::1::::<>Card<>::
+holy_water.tres::Resource::7866899484392460536::1723289214::0::1::::<><>::uid://cqnqskao21dc8::::res://assets/Spell Card/holy_water.png<>res://CardDataBase/spell_card/holy_water.gd
+nuke.gd::GDScript::-1::1723256890::0::1::::<>Card<>::
+nuke.tres::Resource::1837474901827870565::1723297620::0::1::::<><>::uid://dxtrqoxomvqc::::res://assets/Spell Card/nuke.png<>res://CardDataBase/spell_card/nuke.gd
+rot.gd::GDScript::-1::1723294504::0::1::::<>Card<>::
+rot.tres::Resource::6493495367928011120::1723295976::0::1::::<><>::uid://dhbx1gbapvcmo::::res://assets/Spell Card/rot.png<>res://CardDataBase/spell_card/rot.gd
+russian_roullete.gd::GDScript::-1::1723282938::0::1::::<>Card<>::
+russian_roullete.tres::Resource::7063731718804460264::1723285558::0::1::::<><>::uid://b3yehfaf5abd3::::res://assets/Spell Card/russian_roulette.png<>res://CardDataBase/spell_card/russian_roullete.gd
+::res://custom_resources/::1723290692
+card.gd::GDScript::-1::1723283320::0::1::::Card<>Resource<>::
+card_deck.gd::GDScript::-1::1721676668::0::1::::CardPile<>Resource<>::
+effects.gd::GDScript::-1::1723205770::0::1::::Effect<>RefCounted<>::
+player_points.gd::GDScript::-1::1723248516::0::1::::PlayerPoints<>Points<>::
+points.gd::GDScript::-1::1723290692::0::1::::Points<>Resource<>::
+turn_manager.gd::GDScript::-1::1723118738::0::1::::TurnManager<>Resource<>::
+::res://effects/::1723289002
+kill_all_unit.gd::GDScript::-1::1723289002::0::1::::KillAllUnit<>Effect<>::
+kill_random_unit.gd::GDScript::-1::1723284078::0::1::::KillRandomUnit<>Effect<>::
+point_damage.gd::GDScript::-1::1723205770::0::1::::DamagePoint<>Effect<>::
+point_grant.gd::GDScript::-1::1723205770::0::1::::GrantPoint<>Effect<>::
+point_per_turn_change.gd::GDScript::-1::1723245380::0::1::::ChangePointTurn<>Effect<>::
+::res://global/::1723251882
+events.gd::GDScript::-1::1723251882::0::1::::<>Node<>::
+::res://main_menu/::1723298440
+main_menu.gd::GDScript::-1::1723297266::0::1::::MainMenu<>Control<>::
+main_menu.tscn::PackedScene::2894090130463572086::1723298440::0::1::::<><>::res://main_menu/main_menu.gd<>uid://qy611pqhr1rr::::res://settings/settings.tscn<>uid://blklev58qn4eg::::res://assets/tavern_background.jpg<>uid://vjkfsfkchhdo::::res://assets/MorrisRoman-Black.ttf<>uid://d1s13f03fyixm::::res://assets/main_menu_audio.ogg<>uid://ctu7epdcu2p6e::::res://assets/click-3.ogg
+::res://Scenes/::1723298438
+battle.gd::GDScript::-1::1723291898::0::1::::<>Node2D<>::
+battle.tscn::PackedScene::1700618641707304042::1723298438::0::1::::<><>::res://Scenes/battle.gd<>uid://blklev58qn4eg::::res://assets/tavern_background.jpg<>res://Scenes/UI/hand.gd<>uid://bk06ilv0q5vt3::::res://Scenes/CardTargetSelector/card_target_selector.tscn<>uid://bdjn22cvqu3yg::::res://Scenes/Player/user_in_board.tscn<>uid://bhoi3dag5ju52::::res://Scenes/Player/Startup Resource/player_start_point.tres<>uid://c7sx7hlttspnt::::res://Scenes/Player/Startup Resource/second_player.tres<>uid://c73xkrob2w4rt::::res://Scenes/Player/Startup Resource/third_player.tres<>res://Scenes/Player/player_handler.gd<>res://Scenes/UI/battle_ui.gd<>uid://cpxubtfbjcc5s::::res://Scenes/Player/Startup Resource/fourth_player.tres<>uid://q2h6eojpic1r::::res://Scenes/UI/mana_ui.tscn<>uid://b1njbo8bx2tgm::::res://main_theme.tres<>uid://c7m0ddqad18ee::::res://Scenes/UI/tooltip.tscn<>uid://dcoe06c6xkvbc::::res://Scenes/UI/battle_over_panel.tscn<>uid://ctu7epdcu2p6e::::res://assets/click-3.ogg<>uid://didxmbhinej6f::::res://assets/Game Start (mp3cut.net).mp3<>uid://cjwi4voxab1hn::::res://assets/Enemy Turn.mp3<>uid://cm2c737o8xcmr::::res://Scenes/UI/ai_transition.tscn
+::res://Scenes/Card/::1723298438
+Card_State_Machine.gd::GDScript::-1::1721541668::0::1::::CardStateMachine<>Node<>::
+card_ui.gd::GDScript::-1::1723206548::0::1::::CardUI<>Control<>::
+card_ui.tscn::PackedScene::3189942701214918064::1723298438::0::1::::<><>::uid://b1njbo8bx2tgm::::res://main_theme.tres<>res://Scenes/Card/card_ui.gd<>res://Scenes/Card/Card_State_Machine.gd<>uid://teohvhssanr5::::res://Scenes/Card/style/card_draggin_style.tres<>uid://dy125u24od6dc::::res://assets/knight.jpg<>res://Scenes/Card/card_state/card_base_state.gd<>res://Scenes/Card/card_state/card_clicked_state.gd<>res://Scenes/Card/card_state/card_dragging_state.gd<>res://Scenes/Card/card_state/card_releasing_state.gd<>res://Scenes/Card/card_state/card_aiming_state.gd<>uid://ctu7epdcu2p6e::::res://assets/click-3.ogg
+::res://Scenes/Card/card_state/::1723230406
+card_aiming_state.gd::GDScript::-1::1721767342::0::1::::<>CardState<>::
+card_base_state.gd::GDScript::-1::1722597528::0::1::::<>CardState<>::
+card_clicked_state.gd::GDScript::-1::1723230322::0::1::::<>CardState<>::
+card_dragging_state.gd::GDScript::-1::1721952502::0::1::::<>CardState<>::
+card_releasing_state.gd::GDScript::-1::1723230406::0::1::::<>CardState<>::
+card_states.gd::GDScript::-1::1721541324::0::1::::CardState<>Node<>::
+::res://Scenes/Card/style/::1723208914
+card_base_style.tres::StyleBoxFlat::3232807151776727861::1722023084::0::1::::<><>::
+card_draggin_style.tres::StyleBoxFlat::1342709193240810420::1721768648::0::1::::<><>::
+card_hover_style.tres::StyleBoxFlat::7352602639875210457::1721768420::0::1::::<><>::
+::res://Scenes/CardTargetSelector/::1723298438
+card_arc.tscn::PackedScene::1138512550273390213::1723259058::0::1::::<><>::
+card_target_selector.gd::GDScript::-1::1721631446::0::1::::<>Node2D<>::
+card_target_selector.tscn::PackedScene::3141815688408134214::1723298438::0::1::::<><>::res://Scenes/CardTargetSelector/card_target_selector.gd<>uid://qhreuqmdrysj::::res://Scenes/CardTargetSelector/card_arc.tscn<>uid://cjwi4voxab1hn::::res://assets/Enemy Turn.mp3
+::res://Scenes/Player/::1723298438
+player_handler.gd::GDScript::-1::1723295754::0::1::::PlayerHandler<>Node<>::
+user_in_board.gd::GDScript::-1::1723296810::0::1::::Player<>Node2D<>::
+user_in_board.tscn::PackedScene::2616405573931539686::1723298438::0::1::::<><>::res://Scenes/Player/user_in_board.gd<>uid://b1njbo8bx2tgm::::res://main_theme.tres<>uid://ddxhm7khub0jo::::res://Scenes/Player/Board/player_hud.tscn<>uid://d4dxehgk1fci2::::res://Scenes/Player/Board/player_board_ui.tscn
+::res://Scenes/Player/Board/::1723298438
+player_board_ui.gd::GDScript::-1::1723295314::0::1::::PlayerBoard<>HBoxContainer<>::
+player_board_ui.tscn::PackedScene::9202335661275245499::1723298438::0::1::::<><>::res://Scenes/Player/Board/player_board_ui.gd<>uid://ctu7epdcu2p6e::::res://assets/click-3.ogg
+player_hud.tscn::PackedScene::7417757415353091148::1723298438::0::1::::<><>::uid://b1njbo8bx2tgm::::res://main_theme.tres<>res://Scenes/Player/Board/player_hud_ui.gd<>uid://dxlclt7r0em6t::::res://assets/point ball.png
+player_hud_ui.gd::GDScript::-1::1723253946::0::1::::PointUI<>Control<>::
+::res://Scenes/Player/Startup Resource/::1723298370
+card_deck_start.tres::Resource/CardPile::885664890844599377::1723295688::0::1::::<><>::res://custom_resources/card_deck.gd<>uid://c7vyvntljxkrw::::res://CardDataBase/spell_card/russian_roullete.tres<>uid://db4h5bsh7gmit::::res://CardDataBase/attack_card/Demon/Astaroth.tres<>uid://b1gs6tmehdj6e::::res://CardDataBase/attack_card/Demon/Avaritia.tres<>uid://1gc7cksixdc4::::res://CardDataBase/spell_card/nuke.tres<>uid://dkc1xkayvynjc::::res://CardDataBase/spell_card/holy_water.tres<>uid://b8ct7wos2k3kq::::res://CardDataBase/attack_card/Demon/Ira.tres<>uid://dk10k0r4esv8a::::res://CardDataBase/spell_card/energy_drink.tres<>uid://1ph76ii1j4wj::::res://CardDataBase/attack_card/Demon/Lilith.tres<>uid://ct02opds2jpro::::res://CardDataBase/spell_card/demonic_ritual.tres<>uid://d4mjap6q0suud::::res://CardDataBase/spell_card/death.tres<>uid://b2b3ujmfpyr0h::::res://CardDataBase/spell_card/coin.tres<>uid://cbt11a7smk4do::::res://CardDataBase/attack_card/Human/Assasin.tres<>uid://duk8ku5wih4bg::::res://CardDataBase/spell_card/aurora.tres<>uid://cfiljfftax5x7::::res://CardDataBase/attack_card/Human/healer.tres<>uid://ctubxiboioaqg::::res://CardDataBase/attack_card/Human/knight.tres<>uid://djjvx7ihhmxs2::::res://CardDataBase/attack_card/Human/Sorcerer.tres<>uid://by3h5sk0tfmy6::::res://CardDataBase/spell_card/camp_fire.tres<>uid://dfqu043tnoh85::::res://CardDataBase/spell_card/curse.tres<>uid://c2eylhcpjvwnd::::res://CardDataBase/spell_card/fireball.tres<>uid://cyrq6jru0ti8g::::res://CardDataBase/spell_card/rot.tres<>uid://k5123jl7surt::::res://CardDataBase/attack_card/Demon/demon_imp.tres<>uid://b0bvw6rrcx26t::::res://CardDataBase/spell_card/heaven_bless.tres
+fourth_player.tres::Resource/PlayerPoints::5874371841674516118::1723295782::0::1::::<><>::res://custom_resources/player_points.gd<>uid://mva1hxlnh8iv::::res://Scenes/Player/Startup Resource/card_deck_start.tres
+player_start_point.tres::Resource/PlayerPoints::2907179773770764367::1723297328::0::1::::<><>::res://custom_resources/player_points.gd<>uid://mva1hxlnh8iv::::res://Scenes/Player/Startup Resource/card_deck_start.tres
+second_player.tres::Resource/PlayerPoints::7057497185160588009::1723298370::0::1::::<><>::res://custom_resources/player_points.gd<>uid://mva1hxlnh8iv::::res://Scenes/Player/Startup Resource/card_deck_start.tres
+testing_deck.tres::Resource/CardPile::5927209151883901201::1723295034::0::1::::<><>::uid://b8ct7wos2k3kq::::res://CardDataBase/attack_card/Demon/Ira.tres<>res://custom_resources/card_deck.gd<>uid://d4mjap6q0suud::::res://CardDataBase/spell_card/death.tres
+third_player.tres::Resource/PlayerPoints::7078102204296219337::1723295782::0::1::::<><>::res://custom_resources/player_points.gd<>uid://mva1hxlnh8iv::::res://Scenes/Player/Startup Resource/card_deck_start.tres
+::res://Scenes/UI/::1723298440
+ai_transition.gd::GDScript::-1::1723260990::0::1::::<>Control<>::
+ai_transition.tscn::PackedScene::5671025790561341369::1723298440::0::1::::<><>::res://Scenes/UI/ai_transition.gd<>uid://vybwsrmv417b::::res://assets/aurora.png<>uid://b1njbo8bx2tgm::::res://main_theme.tres
+battle_over_panel.gd::GDScript::-1::1723296656::0::1::::BattleOverPanel<>Panel<>::
+battle_over_panel.tscn::PackedScene::7328830172484007576::1723298438::0::1::::<><>::res://Scenes/UI/battle_over_panel.gd<>uid://b1njbo8bx2tgm::::res://main_theme.tres
+battle_ui.gd::GDScript::-1::1723093422::0::1::::BattleUI<>CanvasLayer<>::
+card_on_board_ui.gd::GDScript::-1::1723051362::0::1::::CardonBoard<>HBoxContainer<>::
+card_on_board_ui.tscn::PackedScene::7241879134167121488::1723298438::0::1::::<><>::res://Scenes/UI/card_on_board_ui.gd<>uid://bghwob7qgjdvy::::res://assets/healer.jpg
+hand.gd::GDScript::-1::1723285558::0::1::::Hand<>HBoxContainer<>::
+mana_ui.gd::GDScript::-1::1722664850::0::1::::ManaUI<>Panel<>::
+mana_ui.tscn::PackedScene::1179240308278493021::1723298438::0::1::::<><>::uid://b1njbo8bx2tgm::::res://main_theme.tres<>res://Scenes/UI/mana_ui.gd<>uid://bhoi3dag5ju52::::res://Scenes/Player/Startup Resource/player_start_point.tres
+tooltip.gd::GDScript::-1::1722598194::0::1::::Tooltip<>PanelContainer<>::
+tooltip.tscn::PackedScene::7045180361344822288::1723298438::0::1::::<><>::uid://b1njbo8bx2tgm::::res://main_theme.tres<>res://Scenes/UI/tooltip.gd
+::res://settings/::1723298438
+resolution_mode_button.gd::GDScript::-1::1723220872::0::1::::<>Control<>::
+resolution_mode_button.tscn::PackedScene::999559402511601835::1723223904::0::1::::<><>::uid://bkhycfxsdrdm5::::res://settings/settings_display_button.tscn<>res://settings/resolution_mode_button.gd
+settings.gd::GDScript::-1::1723231262::0::1::::OptionsMenu<>Control<>::
+settings.tscn::PackedScene::1174496611239430387::1723298438::0::1::::<><>::res://settings/settings.gd<>uid://vjkfsfkchhdo::::res://assets/MorrisRoman-Black.ttf<>uid://cgi71v7slimp1::::res://settings/settings_tab_container.tscn<>uid://ctu7epdcu2p6e::::res://assets/click-3.ogg
+settings_display_button.tscn::PackedScene::3104220842735819258::1723223904::0::1::::<><>::uid://vjkfsfkchhdo::::res://assets/MorrisRoman-Black.ttf
+settings_tab_container.tscn::PackedScene::5212479978913889272::1723223918::0::1::::<><>::uid://dm25vcwny2xw8::::res://settings/windowed_mode_button.tscn<>uid://vjkfsfkchhdo::::res://assets/MorrisRoman-Black.ttf<>uid://oigukre1h5xn::::res://settings/resolution_mode_button.tscn
+windowed_mode_button.gd::GDScript::-1::1723224080::0::1::::<>Control<>::
+windowed_mode_button.tscn::PackedScene::8059125525206521057::1723223906::0::1::::<><>::uid://bkhycfxsdrdm5::::res://settings/settings_display_button.tscn<>res://settings/windowed_mode_button.gd

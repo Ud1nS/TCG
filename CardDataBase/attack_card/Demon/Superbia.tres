@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://clxrrs047qvgj"]
+
+[ext_resource type="Texture2D" uid="uid://dhtnagecqxdoy" path="res://assets/Attack Card/Superbia.png" id="1_w87dp"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Superbia.gd" id="2_a8nmb"]
+
+[resource]
+script = ExtResource("2_a8nmb")
+id = "Acedia"
+type = 1
+target = 5
+cost = 4
+image = ExtResource("1_w87dp")
+tooltip_text = "[center] Summon Superbia The Supreme"

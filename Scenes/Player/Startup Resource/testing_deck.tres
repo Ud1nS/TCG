@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CardPile" load_steps=4 format=3 uid="uid://cqpgjexftb3eb"]
+
+[ext_resource type="Resource" uid="uid://b8ct7wos2k3kq" path="res://CardDataBase/attack_card/Demon/Ira.tres" id="1_6skb1"]
+[ext_resource type="Script" path="res://custom_resources/card_deck.gd" id="1_xxned"]
+[ext_resource type="Resource" uid="uid://d4mjap6q0suud" path="res://CardDataBase/spell_card/death.tres" id="2_y570h"]
+
+[resource]
+script = ExtResource("1_xxned")
+cards = Array[Resource("res://custom_resources/card.gd")]([ExtResource("1_6skb1"), ExtResource("1_6skb1"), ExtResource("1_6skb1"), ExtResource("1_6skb1"), ExtResource("2_y570h"), ExtResource("2_y570h"), ExtResource("2_y570h"), ExtResource("2_y570h"), ExtResource("2_y570h"), ExtResource("1_6skb1")])

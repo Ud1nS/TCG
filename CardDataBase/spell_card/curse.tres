@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dfqu043tnoh85"]
+
+[ext_resource type="Texture2D" uid="uid://dp13o4s5i7g10" path="res://assets/Spell Card/Curse.png" id="1_3b1wk"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/curse.gd" id="1_mtnax"]
+
+[resource]
+script = ExtResource("1_mtnax")
+id = "Curse"
+type = 2
+target = 3
+cost = 3
+image = ExtResource("1_3b1wk")
+tooltip_text = "[center]Deal [color=\"red\"]1[/color] damage to all enemy Point per turn.[/center]"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://db4h5bsh7gmit"]
+
+[ext_resource type="Texture2D" uid="uid://bkl1viboape46" path="res://assets/Attack Card/Astaroth.png" id="1_7oweh"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Astaroth.gd" id="1_stuq8"]
+
+[resource]
+script = ExtResource("1_stuq8")
+id = "Astaroth"
+type = 1
+target = 5
+cost = 2
+image = ExtResource("1_7oweh")
+tooltip_text = "[center] Summon Astaroth The Wicked  to [color=purple]-1[/color]  point per turn for all enemy player point.[/center]"

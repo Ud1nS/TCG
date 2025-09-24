@@ -1,0 +1,14 @@
+Label
+RichTextLabel
+Panel
+TextureRect
+AudioStreamPlayer2D
+AudioStreamPlayer3D
+AudioStreamPlayer
+ColorRect
+AnimationPlayer
+CanvasLayer
+Button
+VBoxContainer
+Node
+HBoxContainer

@@ -1,0 +1,55 @@
+res://CardDataBase/attack_card/Demon/Acedia.tres::371e4ab1b4b9a5e7147bd120718095df::1723188128::res://.godot/exported/133200997/export-bfe59e6a8e26bb81d60d24b05d01d85f-Acedia.res
+res://CardDataBase/attack_card/Demon/Astaroth.tres::44a31f5536d3e4e77b18a0e10de0c400::1723282876::res://.godot/exported/133200997/export-95d347673dbf572516ca44d270b8ed0e-Astaroth.res
+res://CardDataBase/attack_card/Demon/Avaritia.tres::2210c18ad15fd5e7b0149fc3c6fa2a87::1723276977::res://.godot/exported/133200997/export-87fb4c1852857e0714d877f7dc027317-Avaritia.res
+res://CardDataBase/attack_card/Demon/demon_imp.tres::482901cbbb52b2915afd80ab0a035f99::1723276530::res://.godot/exported/133200997/export-821bce35d7d727e9f84bfad2753c848c-demon_imp.res
+res://CardDataBase/attack_card/Demon/Ira.tres::7fb000d67543c2ccf4af2d5720a1a378::1723283855::res://.godot/exported/133200997/export-08347919e3bc8620ee8c005ffbe83c47-Ira.res
+res://CardDataBase/attack_card/Demon/Lilith.tres::e1edf073983631eb70e8ec1987cd4c1f::1723283855::res://.godot/exported/133200997/export-b67095c34fc6c807641f6b27942647d9-Lilith.res
+res://CardDataBase/attack_card/Demon/Luxuria.tres::fa03e6b29b72990a8f4e8560e2ccb1a3::1723194584::res://.godot/exported/133200997/export-2f73d58a007ad16c811d2fa3d6d8324f-Luxuria.res
+res://CardDataBase/attack_card/Demon/Pietas.tres::d2956d059270dd3f71f89778c61d41ed::1723194584::res://.godot/exported/133200997/export-65816bf4199aafd2381f5fb56b3912b9-Pietas.res
+res://CardDataBase/attack_card/Demon/Superbia.tres::cae01aee3aa35b65e52d32c25729dc51::1723194626::res://.godot/exported/133200997/export-14d2ca5debc8a529a2bdee5f5ffdcc10-Superbia.res
+res://CardDataBase/attack_card/Demon/Vaingloria.tres::4e4920912ce145d005463cee103caea0::1723194674::res://.godot/exported/133200997/export-0d46531b79cc581e5ab6fbce0c9fefa6-Vaingloria.res
+res://CardDataBase/attack_card/Human/Assasin.tres::2b2d8f20edbba7660a678a9e1b18d23d::1723269583::res://.godot/exported/133200997/export-4a4c6fc8a3807c21e1845cbfc2ddb213-Assasin.res
+res://CardDataBase/attack_card/Human/healer.tres::d8c73d41a9bbd28ae3ff75f50e9c434c::1723269583::res://.godot/exported/133200997/export-26e96901ce2ee5724807ce658c90b47c-healer.res
+res://CardDataBase/attack_card/Human/knight.tres::11e666f61fb2fcab8769a634c943ba44::1723269583::res://.godot/exported/133200997/export-90b5d35b90a20f49022a366d7fcc153e-knight.res
+res://CardDataBase/attack_card/Human/Sorcerer.tres::ce9804a56370430e4a429933575a90bf::1723275040::res://.godot/exported/133200997/export-1c8d577efba2eabe1062f906abf57694-Sorcerer.res
+res://CardDataBase/spell_card/aurora.tres::4898eec0c5595330cd9e4d34defa2682::1723269583::res://.godot/exported/133200997/export-2f43854ffbeeaf32489672797894589e-aurora.res
+res://CardDataBase/spell_card/camp_fire.tres::e5a925118efaf211f923db47e02a1aa1::1723277904::res://.godot/exported/133200997/export-ea3b76656b62e7599f5a7c543963407e-camp_fire.res
+res://CardDataBase/spell_card/coin.tres::1f10118d9c63b2eeaab4f90e60206db3::1723269583::res://.godot/exported/133200997/export-2ba9e6dbf3e8c9486efd3b23a8cba04a-coin.res
+res://CardDataBase/spell_card/curse.tres::a9193315b644f51f189d479472fa5d24::1723283703::res://.godot/exported/133200997/export-65764a03fe936f90cb7237f148aff35e-curse.res
+res://CardDataBase/spell_card/fireball.tres::9acaaccdeb25443c87e4dcca025eed61::1723271716::res://.godot/exported/133200997/export-914da215e9064653cab7150d96e04c7c-fireball.res
+res://CardDataBase/spell_card/nuke.tres::a68c8bd2f624194b8086e5e5609c4d6c::1723286819::res://.godot/exported/133200997/export-96d6d9bfabc2397be7a1c1098e468c80-nuke.res
+res://CardDataBase/spell_card/energy_drink.tres::785a6318681e084ba1caa956e620274a::1723277904::res://.godot/exported/133200997/export-28647786b217c46ee881abafd4f4ad6a-energy_drink.res
+res://CardDataBase/spell_card/demonic_ritual.tres::7a8641a20526a4d7814920b73e50acff::1723283703::res://.godot/exported/133200997/export-b6d2f011ef84e0eeedd0369a7ced4273-demonic_ritual.res
+res://CardDataBase/spell_card/holy_water.tres::09e799f7911744eb2ce0f338bb7ae97e::1723278412::res://.godot/exported/133200997/export-8cf821d319d62fe6c7db1a7b8b9c8352-holy_water.res
+res://CardDataBase/spell_card/death.tres::de5fab40ef16f2681df212dd062111ac::1723278412::res://.godot/exported/133200997/export-f45fe0464653064f1e5ee3c6a8bda043-death.res
+res://CardDataBase/spell_card/rot.tres::8ac0bd8ee00c19f2406648962f18ce34::1723285175::res://.godot/exported/133200997/export-b58dc7df483f3fe5cc5da9201fbd50db-rot.res
+res://CardDataBase/spell_card/russian_roullete.tres::023f7deb470f928789025a2b42549e32::1723274756::res://.godot/exported/133200997/export-c4effda5c42b7d8cb746a101e60b2f4b-russian_roullete.res
+res://main_menu/main_menu.tscn::a21f33022def6d5baf6d8c3683bd05da::1723286529::res://.godot/exported/133200997/export-07bdc61c2b1454d495347d522594be18-main_menu.scn
+res://Scenes/Card/style/card_base_style.tres::a27236e43fc57652a8e3da72f1c33acc::1722012284::res://.godot/exported/133200997/export-2b506191877588b85a5a13b85158fb2d-card_base_style.res
+res://Scenes/Card/style/card_draggin_style.tres::54e6bc3f98dd4301b2ceaa7a8ac205f9::1721757848::res://.godot/exported/133200997/export-e6951c33c60d5a7270f93408556405d7-card_draggin_style.res
+res://Scenes/Card/style/card_hover_style.tres::a57bf1e27a871424b3d13c7b5f551617::1721757620::res://.godot/exported/133200997/export-0a923825a4f1e9707c3cbeb31e319175-card_hover_style.res
+res://Scenes/Card/card_ui.tscn::607f99251f43cd0f4f80e34eab57bcde::1723286527::res://.godot/exported/133200997/export-a2fb509416175e2b96f402774406c33d-card_ui.scn
+res://Scenes/CardTargetSelector/card_arc.tscn::c1015cef55ea6730be07b5ae010fc1c6::1723248256::res://.godot/exported/133200997/export-613fd00700d04b3370f0bbdf013da029-card_arc.scn
+res://Scenes/CardTargetSelector/card_target_selector.tscn::50be3e95e2a2b048159372e92ce051c1::1723286528::res://.godot/exported/133200997/export-fda968cb9ff758268ba28d86055a21d8-card_target_selector.scn
+res://Scenes/Player/Board/player_board_ui.tscn::2b4b1cc6f1093152be2b279e760358c5::1723286528::res://.godot/exported/133200997/export-09a40e9f8840141b2b2e2f3b0e513b0e-player_board_ui.scn
+res://Scenes/Player/Board/player_hud.tscn::f37d5580b5bf05c73b8bb07528ab4e3e::1723286528::res://.godot/exported/133200997/export-c0928af541faecbbc0278453ed9dc525-player_hud.scn
+res://Scenes/Player/Startup Resource/card_deck_start.tres::a34a57e83dd94e509efc6f0896782e7b::1723284886::res://.godot/exported/133200997/export-3abe3a2ebcefc3ec2a1bb35a73408095-card_deck_start.res
+res://Scenes/Player/Startup Resource/fourth_player.tres::0a248f53c93f2d127e7e2a0b5e141b8d::1723284981::res://.godot/exported/133200997/export-2fa0fb5bafa20c0c44947fd7f3902203-fourth_player.res
+res://Scenes/Player/Startup Resource/player_start_point.tres::f895edd9abf3d01e6899388959ac3ff1::1723286526::res://.godot/exported/133200997/export-6a92e636fd4e93028c8c11c11ad1bc6f-player_start_point.res
+res://Scenes/Player/Startup Resource/second_player.tres::5b9ed1c0925ddd6e82d4fc47e4950ebe::1723284981::res://.godot/exported/133200997/export-4090c9bfa3f4a98956b39b48a7138f1f-second_player.res
+res://Scenes/Player/Startup Resource/testing_deck.tres::6f4e05cc62075280431a6b7710639f04::1723284233::res://.godot/exported/133200997/export-5119bc4357e0a765e1a4383da7619ea8-testing_deck.res
+res://Scenes/Player/Startup Resource/third_player.tres::d766c3fd64d4efb385ae9571f23c30b9::1723284981::res://.godot/exported/133200997/export-11254caacfc4dae1f3ef1d99b43bee2e-third_player.res
+res://Scenes/Player/user_in_board.tscn::ca8d9351917b01bf485ebd2b3e049216::1723286824::res://.godot/exported/133200997/export-df3697c65fe71f798b9d8e9158f26ce8-user_in_board.scn
+res://Scenes/UI/ai_transition.tscn::a46e62765783847b028f0d2302d07fc5::1723286529::res://.godot/exported/133200997/export-b2c3756e1eb03ac0a25fb2ae508a2ad5-ai_transition.scn
+res://Scenes/UI/battle_over_panel.tscn::e549dcc862fddab280a0a8eac7bd7a74::1723286528::res://.godot/exported/133200997/export-8855d32f94d40f1ec468d88a26d3b87b-battle_over_panel.scn
+res://Scenes/UI/card_on_board_ui.tscn::18b3803c16e5230eece45c1478afe035::1723286528::res://.godot/exported/133200997/export-febdf5b59e66237d7ea693bcf53e8d08-card_on_board_ui.scn
+res://Scenes/UI/mana_ui.tscn::36dea233e5b65356f094cc5d197e452f::1723286528::res://.godot/exported/133200997/export-a269a454e2eed1d14a145452e09fa3bf-mana_ui.scn
+res://Scenes/UI/tooltip.tscn::11eb2e4bd25ab5725fff87a417cc1a77::1723286528::res://.godot/exported/133200997/export-84e4823ababc3f04b8e2aa51df6bc221-tooltip.scn
+res://Scenes/battle.tscn::de98d1c702650f0fa29cafd01375fae2::1723286527::res://.godot/exported/133200997/export-28ad95841d9518eda4049cc7e650bc57-battle.scn
+res://settings/resolution_mode_button.tscn::4877999b3e6534515e01c71a17a95113::1723213104::res://.godot/exported/133200997/export-6b4abd0e8b4f8abc161e09ea84357fb9-resolution_mode_button.scn
+res://settings/settings.tscn::7e4cd64f4ee11d23dcad0a390066292a::1723286529::res://.godot/exported/133200997/export-726c620f6b2f9e1acb5617f84768051c-settings.scn
+res://settings/settings_display_button.tscn::261a8fbf24d86e061aa77a4b0c7197b4::1723213104::res://.godot/exported/133200997/export-69b397d3b8093eb77e57da273bee6926-settings_display_button.scn
+res://settings/settings_tab_container.tscn::4ff855da6a4a8141a901cfe4c711830d::1723213117::res://.godot/exported/133200997/export-85e1f7da38bd09e43ff6f6acdc42a3c7-settings_tab_container.scn
+res://settings/windowed_mode_button.tscn::3825d27d69c75fc60c6fb1c6347ad799::1723213105::res://.godot/exported/133200997/export-61ac3df6d2708eca4b932e8bec0ae8fd-windowed_mode_button.scn
+res://main_theme.tres::c087912783e60d4c8297edda1b2c112b::1723269583::res://.godot/exported/133200997/export-20b5b92c2f817caccb6dc24c0a7175e7-main_theme.res
+res://CardDataBase/spell_card/heaven_bless.tres::355b275a171521e77a9996eb0a10a0d9::1723284842::res://.godot/exported/133200997/export-8ceae52382de6bca513ad0937624179b-heaven_bless.res

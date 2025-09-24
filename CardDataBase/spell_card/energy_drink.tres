@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dk10k0r4esv8a"]
+
+[ext_resource type="Texture2D" uid="uid://bpetplkxrbb1m" path="res://assets/Spell Card/energy_drink.png" id="1_xlch3"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/energy_drink.gd" id="2_8qmmx"]
+
+[resource]
+script = ExtResource("2_8qmmx")
+id = "Energy Drink"
+type = 2
+target = 1
+cost = 1
+image = ExtResource("1_xlch3")
+tooltip_text = "[center]Gain [color=blue]4[/color] Point.[/center]"

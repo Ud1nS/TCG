@@ -1,0 +1,129 @@
+[gd_scene load_steps=17 format=3 uid="uid://yh168j8o6723"]
+
+[ext_resource type="Script" path="res://Scenes/battle.gd" id="1_jx3ot"]
+[ext_resource type="Texture2D" uid="uid://blklev58qn4eg" path="res://assets/tavern_background.jpg" id="1_nv31r"]
+[ext_resource type="Script" path="res://Scenes/UI/hand.gd" id="2_ddoah"]
+[ext_resource type="PackedScene" uid="uid://bk06ilv0q5vt3" path="res://Scenes/CardTargetSelector/card_target_selector.tscn" id="3_qk2jr"]
+[ext_resource type="PackedScene" uid="uid://bdjn22cvqu3yg" path="res://Scenes/Player/user_in_board.tscn" id="4_lrxol"]
+[ext_resource type="Resource" uid="uid://bhoi3dag5ju52" path="res://Scenes/Player/Startup Resource/player_start_point.tres" id="5_5a4jq"]
+[ext_resource type="Resource" uid="uid://c7sx7hlttspnt" path="res://Scenes/Player/Startup Resource/second_player.tres" id="5_x8p6g"]
+[ext_resource type="Resource" uid="uid://c73xkrob2w4rt" path="res://Scenes/Player/Startup Resource/third_player.tres" id="7_bwfsm"]
+[ext_resource type="Script" path="res://Scenes/Player/player_handler.gd" id="7_n8xtd"]
+[ext_resource type="Script" path="res://Scenes/UI/battle_ui.gd" id="7_or0tr"]
+[ext_resource type="Resource" uid="uid://cpxubtfbjcc5s" path="res://Scenes/Player/Startup Resource/fourth_player.tres" id="8_jcjba"]
+[ext_resource type="PackedScene" uid="uid://q2h6eojpic1r" path="res://Scenes/UI/mana_ui.tscn" id="10_mkmd0"]
+[ext_resource type="Theme" uid="uid://b1njbo8bx2tgm" path="res://main_theme.tres" id="12_qrueq"]
+[ext_resource type="PackedScene" uid="uid://c7m0ddqad18ee" path="res://Scenes/UI/tooltip.tscn" id="12_sflmq"]
+[ext_resource type="PackedScene" uid="uid://dcoe06c6xkvbc" path="res://Scenes/UI/battle_over_panel.tscn" id="15_8spva"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2hptq"]
+size = Vector2(1800, 700)
+
+[node name="Battle" type="Node2D"]
+script = ExtResource("1_jx3ot")
+player_point = ExtResource("5_5a4jq")
+
+[node name="Background" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.792157)
+scale = Vector2(2, 1.83673)
+texture = ExtResource("1_nv31r")
+centered = false
+
+[node name="CardDropArea" type="Area2D" parent="."]
+collision_layer = 2
+
+[node name="DroppingArea" type="CollisionShape2D" parent="CardDropArea"]
+position = Vector2(900, 350)
+shape = SubResource("RectangleShape2D_2hptq")
+
+[node name="CardTargetSelector" parent="." instance=ExtResource("3_qk2jr")]
+
+[node name="Player1" parent="." groups=["player"] instance=ExtResource("4_lrxol")]
+position = Vector2(100, 0)
+points = ExtResource("5_5a4jq")
+
+[node name="Player2" parent="." groups=["enemy_player", "player2"] instance=ExtResource("4_lrxol")]
+position = Vector2(962, 0)
+points = ExtResource("5_x8p6g")
+
+[node name="Player3" parent="." groups=["enemy_player", "player3"] instance=ExtResource("4_lrxol")]
+position = Vector2(100, 350)
+points = ExtResource("7_bwfsm")
+
+[node name="Player4" parent="." groups=["enemy_player"] instance=ExtResource("4_lrxol")]
+position = Vector2(962, 350)
+points = ExtResource("8_jcjba")
+
+[node name="PlayerHandler" type="Node" parent="." node_paths=PackedStringArray("hand")]
+script = ExtResource("7_n8xtd")
+hand = NodePath("../BattleUI/Hand")
+
+[node name="BattleUI" type="CanvasLayer" parent="." groups=["ui_layer"]]
+script = ExtResource("7_or0tr")
+player_point = ExtResource("5_5a4jq")
+
+[node name="Hand" type="HBoxContainer" parent="BattleUI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -400.0
+offset_top = -150.0
+offset_right = 400.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+alignment = 1
+script = ExtResource("2_ddoah")
+player_points = ExtResource("5_5a4jq")
+
+[node name="ManaUI" parent="BattleUI" instance=ExtResource("10_mkmd0")]
+offset_left = 42.0
+offset_top = -150.0
+offset_right = 142.0
+offset_bottom = -50.0
+
+[node name="Tooltip" parent="BattleUI" instance=ExtResource("12_sflmq")]
+offset_left = 1339.0
+offset_top = 760.0
+offset_right = 1739.0
+offset_bottom = 860.0
+
+[node name="DrawCard" type="Button" parent="BattleUI"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 173.0
+offset_top = -90.0
+offset_right = 423.0
+offset_bottom = -40.0
+grow_vertical = 0
+theme = ExtResource("12_qrueq")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "DRAW CARD"
+
+[node name="EndTurnButton" type="Button" parent="BattleUI"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 173.0
+offset_top = -150.0
+offset_right = 423.0
+offset_bottom = -100.0
+grow_vertical = 0
+theme = ExtResource("12_qrueq")
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "END TURN"
+
+[node name="BattleOverLayer" type="CanvasLayer" parent="."]
+
+[node name="BattleEndLayer" parent="BattleOverLayer" instance=ExtResource("15_8spva")]
+visible = false
+offset_top = 0.0
+offset_bottom = 900.0
+
+[connection signal="pressed" from="BattleUI/DrawCard" to="PlayerHandler" method="_on_draw_card_pressed"]
+[connection signal="pressed" from="BattleUI/EndTurnButton" to="PlayerHandler" method="_on_end_turn_button_pressed"]

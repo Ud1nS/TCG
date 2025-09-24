@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://csf8005g2q4sq"]
+
+[ext_resource type="Texture2D" uid="uid://dfnwleirk1sl6" path="res://assets/Attack Card/Pietas.png" id="1_u0s6p"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Pietas.gd" id="2_l2n08"]
+
+[resource]
+script = ExtResource("2_l2n08")
+id = "Acedia"
+type = 1
+target = 5
+cost = 0
+image = ExtResource("1_u0s6p")
+tooltip_text = "[center] Summon Acedia The Nothing"

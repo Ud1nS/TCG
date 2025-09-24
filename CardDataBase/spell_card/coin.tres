@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://b2b3ujmfpyr0h"]
+
+[ext_resource type="Texture2D" uid="uid://ccd1yxalrp6sy" path="res://assets/Spell Card/coin.png" id="1_upmtn"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/coin.gd" id="2_dkjvy"]
+
+[resource]
+script = ExtResource("2_dkjvy")
+id = "coin"
+type = 2
+target = 1
+cost = 0
+image = ExtResource("1_upmtn")
+tooltip_text = "[center]Gain [color=blue]2[/color] Point.[/center]"

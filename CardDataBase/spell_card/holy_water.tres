@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dkc1xkayvynjc"]
+
+[ext_resource type="Texture2D" uid="uid://cqnqskao21dc8" path="res://assets/Spell Card/holy_water.png" id="1_qso72"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/holy_water.gd" id="2_wrqwk"]
+
+[resource]
+script = ExtResource("2_wrqwk")
+id = "Holy Water"
+type = 2
+target = 1
+cost = 1
+image = ExtResource("1_qso72")
+tooltip_text = "[center]Gain [color=blue]1[/color] Point per turn.[/center]"

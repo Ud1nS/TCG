@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://1gc7cksixdc4"]
+
+[ext_resource type="Texture2D" uid="uid://dxtrqoxomvqc" path="res://assets/Spell Card/nuke.png" id="1_yd2at"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/nuke.gd" id="2_6av6v"]
+
+[resource]
+script = ExtResource("2_6av6v")
+id = "nuke"
+type = 2
+target = 4
+cost = 3
+image = ExtResource("1_yd2at")
+tooltip_text = "[center]Deal [color=red]25[/color] damage to Everyone Point.[/center]"

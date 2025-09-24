@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://oigukre1h5xn"]
+
+[ext_resource type="PackedScene" uid="uid://bkhycfxsdrdm5" path="res://settings/settings_display_button.tscn" id="1_f8rcd"]
+[ext_resource type="Script" path="res://settings/resolution_mode_button.gd" id="2_18n8b"]
+
+[node name="resolution_mode_button" instance=ExtResource("1_f8rcd")]
+script = ExtResource("2_18n8b")
+
+[node name="HBoxContainer" parent="." index="0"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -90.0
+offset_top = 460.0
+offset_right = 1710.0
+offset_bottom = 524.0
+grow_horizontal = 2
+
+[node name="Label" parent="HBoxContainer" index="0"]
+theme_override_font_sizes/font_size = 37
+text = "Resolution Mode"

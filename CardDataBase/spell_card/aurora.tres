@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://duk8ku5wih4bg"]
+
+[ext_resource type="Script" path="res://CardDataBase/spell_card/aurora.gd" id="1_w25x8"]
+[ext_resource type="Texture2D" uid="uid://vybwsrmv417b" path="res://assets/aurora.png" id="1_yw3pn"]
+
+[resource]
+script = ExtResource("1_w25x8")
+id = "Aurora"
+type = 2
+target = 1
+cost = 3
+image = ExtResource("1_yw3pn")
+tooltip_text = "[center]Gain [color=blue]10[/color] Point.[/center]"

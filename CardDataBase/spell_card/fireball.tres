@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://c2eylhcpjvwnd"]
+
+[ext_resource type="Texture2D" uid="uid://d3k7jpqlnjyvp" path="res://assets/Spell Card/Fireball.png" id="1_5c01f"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/fireball.gd" id="2_d5hmo"]
+
+[resource]
+script = ExtResource("2_d5hmo")
+id = "fireball"
+type = 2
+target = 0
+cost = 1
+image = ExtResource("1_5c01f")
+tooltip_text = "[center]Deal [color=red]3[/color] damage to enemy Point.[/center]"

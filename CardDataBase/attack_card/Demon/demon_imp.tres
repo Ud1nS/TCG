@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://k5123jl7surt"]
+
+[ext_resource type="Texture2D" uid="uid://dgbqxewitalt0" path="res://assets/Attack Card/Gula.png" id="1_hfmca"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/demon_imp.gd" id="2_qpd1x"]
+
+[resource]
+script = ExtResource("2_qpd1x")
+id = "Demon Imp"
+type = 1
+target = 5
+cost = 1
+image = ExtResource("1_hfmca")
+tooltip_text = "[center] Summon demmon imp to gain 1 point per turn[/center]"

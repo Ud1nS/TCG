@@ -1,0 +1,7 @@
+extends Card
+
+func apply_effects(targets: Array[Node]) -> void:
+	#print("addpoint")
+	var grant_effect := GrantPoint.new()
+	grant_effect.amount = 4
+	grant_effect.execute(targets)

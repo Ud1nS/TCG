@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://qhreuqmdrysj"]
+
+[sub_resource type="Curve" id="Curve_qp4x0"]
+min_value = 0.2
+_data = [Vector2(0.0578947, 0.296703), 0.0, 0.0, 0, 0, Vector2(0.157895, 0.797802), 0.371184, 0.371184, 0, 0, Vector2(0.357895, 0.912088), 0.0, 0.0, 0, 0, Vector2(0.505263, 0.912088), 0.0, 0.0, 0, 0, Vector2(0.647368, 0.92967), 0.0, 0.0, 0, 0, Vector2(0.842105, 0.938462), -0.072623, -0.072623, 0, 0, Vector2(0.889474, 0.287912), 0.0, 0.0, 0, 0]
+point_count = 7
+
+[node name="CardArc" type="Line2D"]
+width = 20.0
+width_curve = SubResource("Curve_qp4x0")

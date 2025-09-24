@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://d4mjap6q0suud"]
+
+[ext_resource type="Texture2D" uid="uid://ddog5it21uuq7" path="res://assets/Spell Card/skull.png" id="1_02xv7"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/death.gd" id="2_gvg5p"]
+
+[resource]
+script = ExtResource("2_gvg5p")
+id = "death"
+type = 2
+target = 2
+cost = 3
+image = ExtResource("1_02xv7")
+tooltip_text = "[center][color=purple]Kill all player first unit[/color][/center]"

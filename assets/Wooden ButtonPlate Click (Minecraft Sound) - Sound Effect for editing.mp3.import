@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://chfpefu1mnmfc"
+path="res://.godot/imported/Wooden ButtonPlate Click (Minecraft Sound) - Sound Effect for editing.mp3-1dc4d08deb49bc8eaa0acf254269195f.mp3str"
+
+[deps]
+
+source_file="res://assets/Wooden ButtonPlate Click (Minecraft Sound) - Sound Effect for editing.mp3"
+dest_files=["res://.godot/imported/Wooden ButtonPlate Click (Minecraft Sound) - Sound Effect for editing.mp3-1dc4d08deb49bc8eaa0acf254269195f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

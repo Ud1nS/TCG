@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://dm25vcwny2xw8"]
+
+[ext_resource type="PackedScene" uid="uid://bkhycfxsdrdm5" path="res://settings/settings_display_button.tscn" id="1_2d5ks"]
+[ext_resource type="Script" path="res://settings/windowed_mode_button.gd" id="2_gmclj"]
+
+[node name="windowed_mode_button" instance=ExtResource("1_2d5ks")]
+script = ExtResource("2_gmclj")
+
+[node name="HBoxContainer" parent="." index="0"]
+offset_left = 393.0
+offset_top = 210.0
+offset_right = 2193.0
+offset_bottom = 274.0
+alignment = 0

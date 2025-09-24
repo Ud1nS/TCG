@@ -1,0 +1,52 @@
+[gd_scene load_steps=4 format=3 uid="uid://ddxhm7khub0jo"]
+
+[ext_resource type="Theme" uid="uid://b1njbo8bx2tgm" path="res://main_theme.tres" id="1_r3a6v"]
+[ext_resource type="Script" path="res://Scenes/Player/Board/player_hud_ui.gd" id="2_ckfsa"]
+[ext_resource type="Texture2D" uid="uid://dxlclt7r0em6t" path="res://assets/point ball.png" id="3_1paqe"]
+
+[node name="PlayerBarUI" type="Control" groups=["player_point"]]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 100.0
+offset_bottom = 100.0
+theme = ExtResource("1_r3a6v")
+script = ExtResource("2_ckfsa")
+
+[node name="ContainerPointBall" type="HBoxContainer" parent="."]
+layout_mode = 2
+offset_right = 100.0
+offset_bottom = 100.0
+
+[node name="PointBall" type="TextureRect" parent="ContainerPointBall"]
+layout_mode = 2
+texture = ExtResource("3_1paqe")
+expand_mode = 2
+
+[node name="PointNumber" type="Label" parent="."]
+layout_mode = 2
+offset_right = 100.0
+offset_bottom = 90.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 35
+text = "22"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlayerName" type="Label" parent="."]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 34.0
+offset_right = 337.0
+offset_bottom = 65.0
+theme_override_font_sizes/font_size = 35
+text = "Player Username"
+
+[node name="PointPerTurn" type="Label" parent="."]
+layout_mode = 0
+offset_left = 73.0
+offset_right = 113.0
+offset_bottom = 35.0
+theme = ExtResource("1_r3a6v")
+theme_override_font_sizes/font_size = 40
+text = "+1"

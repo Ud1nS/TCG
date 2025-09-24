@@ -1,0 +1,34 @@
+[gd_resource type="Theme" load_steps=4 format=3 uid="uid://b1njbo8bx2tgm"]
+
+[ext_resource type="StyleBox" uid="uid://bmb84j4ily7lp" path="res://Scenes/Card/style/card_base_style.tres" id="1_76i8f"]
+[ext_resource type="FontFile" uid="uid://vjkfsfkchhdo" path="res://assets/MorrisRoman-Black.ttf" id="1_ujmki"]
+[ext_resource type="StyleBox" uid="uid://dc0wj5xj60hbd" path="res://Scenes/Card/style/card_hover_style.tres" id="2_g2xv4"]
+
+[resource]
+default_font = ExtResource("1_ujmki")
+default_font_size = 0
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/colors/font_disabled_color = Color(0, 0, 0, 1)
+Button/colors/font_focus_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_color = Color(0, 0, 0, 1)
+Button/colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(0, 0, 0, 1)
+Button/colors/icon_disabled_color = Color(0, 0, 0, 1)
+Button/colors/icon_focus_color = Color(0, 0, 0, 1)
+Button/colors/icon_hover_color = Color(0, 0, 0, 1)
+Button/colors/icon_hover_pressed_color = Color(0, 0, 0, 1)
+Button/colors/icon_normal_color = Color(0, 0, 0, 1)
+Button/colors/icon_pressed_color = Color(0, 0, 0, 1)
+Button/constants/h_separation = 0
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 0
+Button/font_sizes/font_size = 16
+Button/fonts/font = ExtResource("1_ujmki")
+Button/styles/disabled = null
+Button/styles/focus = null
+Button/styles/hover = ExtResource("2_g2xv4")
+Button/styles/normal = ExtResource("1_76i8f")
+Button/styles/pressed = null
+Panel/styles/panel = ExtResource("1_76i8f")
+PanelContainer/styles/panel = ExtResource("1_76i8f")

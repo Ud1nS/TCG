@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://ct02opds2jpro"]
+
+[ext_resource type="Texture2D" uid="uid://mmdnlhgtde6b" path="res://assets/Spell Card/demonic_ritual.png" id="1_802eq"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/demonic_ritual.gd" id="2_uf5dm"]
+
+[resource]
+script = ExtResource("2_uf5dm")
+id = "Demonic Ritual"
+type = 2
+target = 3
+cost = 4
+image = ExtResource("1_802eq")
+tooltip_text = "[center]Deal [color=\"red\"]2[/color] damage to all enemy Point per turn.[/center]"

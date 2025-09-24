@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://djjvx7ihhmxs2"]
+
+[ext_resource type="Texture2D" uid="uid://d3okoh1h54g45" path="res://assets/Attack Card/Sorcerer.png" id="1_bi1l2"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Human/Sorcerer.gd" id="2_mcj3y"]
+
+[resource]
+script = ExtResource("2_mcj3y")
+id = "Sorcerer"
+type = 1
+target = 5
+cost = 3
+image = ExtResource("1_bi1l2")
+tooltip_text = "[center] Summon a Sorcerer to kill the first unit of all enemy [\\center]"

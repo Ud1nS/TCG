@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://ctubxiboioaqg"]
+
+[ext_resource type="Texture2D" uid="uid://cmqydi6q28pnh" path="res://assets/Attack Card/Knight.png" id="1_ykgub"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Human/knight.gd" id="2_ehn77"]
+
+[resource]
+script = ExtResource("2_ehn77")
+id = "knight"
+type = 1
+target = 5
+cost = 4
+image = ExtResource("1_ykgub")
+tooltip_text = "[center] Summon a Knight to Gain [color=blue]5[/color] Point per Turn.[/center]"

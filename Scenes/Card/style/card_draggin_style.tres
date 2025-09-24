@@ -1,0 +1,6 @@
+[gd_resource type="StyleBoxFlat" format=3 uid="uid://teohvhssanr5"]
+
+[resource]
+bg_color = Color(0, 0.317647, 0.0705882, 0.815686)
+shadow_color = Color(0, 0.823529, 0, 0.6)
+shadow_size = 3

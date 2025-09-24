@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://b0bvw6rrcx26t"]
+
+[ext_resource type="Texture2D" uid="uid://cr18rg8ife6el" path="res://assets/Spell Card/heaven_bless.png" id="1_fk86d"]
+[ext_resource type="Script" path="res://CardDataBase/spell_card/heaven_bless.gd" id="2_1t3lt"]
+
+[resource]
+script = ExtResource("2_1t3lt")
+id = "Heaven bless"
+type = 2
+target = 1
+cost = 3
+image = ExtResource("1_fk86d")
+tooltip_text = "[center]Gain [color=blue]3[/color] Point per turn.[/center]"

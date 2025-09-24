@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://byo315tc7rvlg"]
+
+[ext_resource type="Texture2D" uid="uid://bgjfwnr6nvldu" path="res://assets/Attack Card/Acedia.png" id="1_7n151"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Acedia.gd" id="1_rkpme"]
+
+[resource]
+script = ExtResource("1_rkpme")
+id = "Acedia"
+type = 1
+target = 5
+cost = 2
+image = ExtResource("1_7n151")
+tooltip_text = "[center] Summon Acedia The Brute"

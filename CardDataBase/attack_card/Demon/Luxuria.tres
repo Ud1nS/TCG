@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://ju3wltos6te7"]
+
+[ext_resource type="Texture2D" uid="uid://cck8k1vqud5d7" path="res://assets/Attack Card/Luxuria.png" id="1_7gbj5"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Luxuria.gd" id="2_tfll6"]
+
+[resource]
+script = ExtResource("2_tfll6")
+id = "Acedia"
+type = 1
+target = 5
+cost = 1
+image = ExtResource("1_7gbj5")
+tooltip_text = "[center] Summon Luxuria The Greed"

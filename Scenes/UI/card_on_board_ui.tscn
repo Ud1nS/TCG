@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dbgaxrem8dcey"]
+
+[ext_resource type="Script" path="res://Scenes/UI/card_on_board_ui.gd" id="1_myrvp"]
+[ext_resource type="Texture2D" uid="uid://bghwob7qgjdvy" path="res://assets/healer.jpg" id="2_koulw"]
+
+[node name="card_on_board_ui" type="HBoxContainer"]
+script = ExtResource("1_myrvp")
+
+[node name="CardBoardImage" type="TextureRect" parent="."]
+custom_minimum_size = Vector2(120, 150)
+layout_mode = 2
+texture = ExtResource("2_koulw")
+expand_mode = 1
+
+[connection signal="ready" from="." to="." method="_on_ready"]

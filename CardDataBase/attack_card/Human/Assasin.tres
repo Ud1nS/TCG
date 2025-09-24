@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://cbt11a7smk4do"]
+
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Human/Assasin.gd" id="1_sjgp4"]
+[ext_resource type="Texture2D" uid="uid://c6mn1qj33pfsr" path="res://assets/Attack Card/Assasin.png" id="1_vxklx"]
+
+[resource]
+script = ExtResource("1_sjgp4")
+id = "Assassin"
+type = 1
+target = 5
+cost = 1
+image = ExtResource("1_vxklx")
+tooltip_text = "[center]Summon Assassin to Gain [color=blue]1[/color] Point per Turn.[/center]"

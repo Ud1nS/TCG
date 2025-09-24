@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://b8ct7wos2k3kq"]
+
+[ext_resource type="Texture2D" uid="uid://dyay1igrminaf" path="res://assets/Attack Card/Ira.png" id="1_ky3j3"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Ira.gd" id="2_tuoqi"]
+
+[resource]
+script = ExtResource("2_tuoqi")
+id = "Ira"
+type = 1
+target = 5
+cost = 4
+image = ExtResource("1_ky3j3")
+tooltip_text = "[center] Summon Ira the Dark Samurai  to [color=purple]-3[/color]  point per turn for all enemy player point.[/center]"

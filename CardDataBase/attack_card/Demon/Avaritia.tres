@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://b1gs6tmehdj6e"]
+
+[ext_resource type="Texture2D" uid="uid://h4145mgv2skh" path="res://assets/Attack Card/Avaritia.png" id="1_se6t1"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Avaritia.gd" id="2_o7d6n"]
+
+[resource]
+script = ExtResource("2_o7d6n")
+id = "Acedia"
+type = 1
+target = 5
+cost = 3
+image = ExtResource("1_se6t1")
+tooltip_text = "[center] Summon Avaritia The Runt  to [color=purple]-1[/color]  point per turn for all enemy player point.[/center]"

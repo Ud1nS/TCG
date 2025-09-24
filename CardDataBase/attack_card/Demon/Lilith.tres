@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://1ph76ii1j4wj"]
+
+[ext_resource type="Texture2D" uid="uid://bikyt0pytbw7w" path="res://assets/Attack Card/Lilith.png" id="1_ax2es"]
+[ext_resource type="Script" path="res://CardDataBase/attack_card/Demon/Lilith.gd" id="2_g01a2"]
+
+[resource]
+script = ExtResource("2_g01a2")
+id = "Lilith"
+type = 1
+target = 5
+cost = 4
+image = ExtResource("1_ax2es")
+tooltip_text = "[center] Summon Lilith The Succubus to Gain [color=blue]2[/color] Point per Turn and do a [color=purple]curse[/color] (-1 point per turn for enemy) player point.[/center]"
